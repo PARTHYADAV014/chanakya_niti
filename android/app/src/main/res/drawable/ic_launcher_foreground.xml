@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Diya ki jyoti (flame) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,31 C47.5,40 46,47.5 54,53.5 C62,47.5 60.5,40 54,31 Z" />
+    <path
+        android:fillColor="#FFFDE7"
+        android:pathData="M54,40 C51.2,45 50.2,48.2 54,51.2 C57.8,48.2 56.8,45 54,40 Z" />
+    <!-- Diya ka deepak (lamp bowl) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M41,56 L67,56 C67,62.4 61.6,66.4 54,66.4 C46.4,66.4 41,62.4 41,56 Z" />
+    <!-- Khuli kitab ka bayan panna (left page) -->
+    <path
+        android:fillColor="#FFF6E0"
+        android:pathData="M54,68 C46,63 37,61 30,62 L30,80 C37,79 46,81 54,86 Z" />
+    <!-- Khuli kitab ka dayan panna (right page) -->
+    <path
+        android:fillColor="#FFEFCB"
+        android:pathData="M54,68 C62,63 71,61 78,62 L78,80 C71,79 62,81 54,86 Z" />
+    <!-- Kitab ki reedh (spine) -->
+    <path
+        android:fillColor="#E6B65A"
+        android:pathData="M52.6,68 L55.4,68 L55.4,86.6 L52.6,86.6 Z" />
+</vector>
